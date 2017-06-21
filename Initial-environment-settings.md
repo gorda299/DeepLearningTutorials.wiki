@@ -20,4 +20,4 @@ cnmem = 0.8
 cxxflags = -D_hypot=hypot
 
 ### .perl script should be executable
-Easy way to do it it's "open file with" and choose C:\Strawberry\perl\bin\perl.exe
+Easy way to do it it's "open file with" and to choose C:\Strawberry\perl\bin\perl.exe
